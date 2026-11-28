@@ -4,8 +4,8 @@ vendas = [150, 280, 350,120,500]
 
 # calculando o total da soma dos elementos da lista 
 total = sum(vendas)
-quantidade = len(vendas) # calcila a quantidade de elementos da lista 
-media = total /quantidade # calcila a media
+quantidade = len(vendas) # calcula a quantidade de elementos da lista 
+media = total /quantidade # calcula a media
 maior = max(vendas) # pega o maior valor
 menor = min(vendas) # pega o menor valor da lista
 print(f'total: R$ {total:2f}') # Exibe o total de vendas com duas 
