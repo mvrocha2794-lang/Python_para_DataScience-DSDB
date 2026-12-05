@@ -6,7 +6,7 @@ vendas = [
     ('Mouse', 150),
     ('Monitor', 1200)
     ('Teclado', 250)
-
+]
 # Laço de repetição para percorrer a lista de tuplas e exibir o nome do produto e seu valor formatado com duas casas decimais 
 for produto, valor in vendas:
     print(f'{produto}: R$ {valor:.2}')
@@ -14,4 +14,4 @@ for produto, valor in vendas:
 
 
 
-]
+
