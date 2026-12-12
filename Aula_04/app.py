@@ -7,7 +7,7 @@ from sklearn.cluster import KMeans
 from sklearn.preprocessing import StandardScaler
 
 st.set_page_config(
-    page_title="S&M Business Analytics",
+    page_title="S&M Business Analytics",    
     page_icon="📊",
     layout="wide"
 )
